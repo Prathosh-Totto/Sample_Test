@@ -134,4 +134,12 @@ async function startServer() {
   });
 }
 
-startServer();
+import url from 'url';
+
+const isMain = process.argv[1] && url.pathToFileURL(process.argv[1]).href === import.meta.url;
+
+if (isMain) {
+  startServer();
+}
+
+export default app;
