@@ -1,0 +1,6 @@
+{
+  "name": "FlashLearn AI - Study Flashcard & Quiz Generator",
+  "description": "An AI-powered study flashcard and quiz generator app that creates 3 short study flashcards with flip-to-reveal answers for any topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
